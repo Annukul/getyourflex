@@ -1,0 +1,130 @@
+---
+import logo from "../assets/logo.png";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <meta name="generator" content={Astro.generator} />
+    <!-- Primary Meta Tags -->
+    <title>Get Your Flex | Premium Social Content for Buyers & Sellers</title>
+    <meta
+      name="description"
+      content="Follow @getyourflex.store on Instagram for exclusive social media content. Buy premium photos and videos or become a seller to monetize your creations instantly."
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta
+      property="og:title"
+      content="Get Your Flex | Premium Social Content for Buyers & Sellers"
+    />
+    <meta
+      property="og:description"
+      content="Join @getyourflex.store on Instagram to discover exclusive photos and videos. Elevate your social media or start selling premium content today!"
+    />
+    <meta
+      property="og:image"
+      content={logo.src}
+    />
+    <meta property="og:url" content="https://getyourflex.store" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Get Your Flex | Premium Social Content for Buyers & Sellers"
+    />
+    <meta
+      name="twitter:description"
+      content="Follow @getyourflex.store on Instagram for premium content. Buy or sell exclusive photos and videos to boost your social media presence."
+    />
+    <meta
+      name="twitter:image"
+      content={logo.src}
+    />
+
+    <!-- Instagram Promotion -->
+    <meta
+      property="og:see_also"
+      content="https://instagram.com/getyourflex.store"
+    />
+
+    <!-- Additional Tags -->
+    <meta
+      name="keywords"
+      content="premium social content, buy social content, sell social media content, exclusive photos, high-quality videos, social media assets, getyourflex.store, Instagram content"
+    />
+    <meta name="author" content="Get Your Flex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+
+    <script is:inline>
+      !(function (t, e) {
+        var o, n, p, r;
+        e.__SV ||
+          ((window.posthog = e),
+          (e._i = []),
+          (e.init = function (i, s, a) {
+            function g(t, e) {
+              var o = e.split(".");
+              2 == o.length && ((t = t[o[0]]), (e = o[1])),
+                (t[e] = function () {
+                  t.push([e].concat(Array.prototype.slice.call(arguments, 0)));
+                });
+            }
+            ((p = t.createElement("script")).type = "text/javascript"),
+              (p.crossOrigin = "anonymous"),
+              (p.async = !0),
+              (p.src = s.api_host + "/static/array.js"),
+              (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(
+                p,
+                r
+              );
+            var u = e;
+            for (
+              void 0 !== a ? (u = e[a] = []) : (a = "posthog"),
+                u.people = u.people || [],
+                u.toString = function (t) {
+                  var e = "posthog";
+                  return (
+                    "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e
+                  );
+                },
+                u.people.toString = function () {
+                  return u.toString(1) + ".people (stub)";
+                },
+                o =
+                  "capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId".split(
+                    " "
+                  ),
+                n = 0;
+              n < o.length;
+              n++
+            )
+              g(u, o[n]);
+            e._i.push([i, s, a]);
+          }),
+          (e.__SV = 1));
+      })(document, window.posthog || []);
+      posthog.init("phc_AlQnpWwMi8EmgoJ4Mwj4VNXRzgAMZWcDw8CNie2QJD4", {
+        api_host: "https://us.i.posthog.com",
+      });
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
+
+<style>
+  html,
+  body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+  }
+</style>
